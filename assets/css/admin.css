@@ -1,0 +1,261 @@
+/**
+ * Variations Manager for WooCommerce — Admin Styles
+ *
+ * @package WC_Variations_Manager
+ */
+
+/* Thumbnail */
+.wcvm-thumbnail {
+	border-radius: 3px;
+	object-fit: cover;
+}
+
+.wcvm-placeholder-image {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	background: #f0f0f1;
+	border-radius: 3px;
+	color: #a7aaad;
+	font-size: 20px;
+}
+
+/* Editable cells */
+.wcvm-editable {
+	cursor: pointer;
+	border-bottom: 1px dashed #2271b1;
+	transition: background-color 0.15s ease;
+}
+
+.wcvm-editable:hover {
+	background-color: #f0f6fc;
+}
+
+/* Inline edit mode */
+.wcvm-inline-edit {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.wcvm-inline-edit input {
+	width: 80px;
+	padding: 3px 6px;
+	border: 1px solid #2271b1;
+	border-radius: 3px;
+	font-size: 13px;
+	outline: none;
+	box-shadow: 0 0 0 1px #2271b1;
+}
+
+.wcvm-inline-edit .wcvm-save-btn {
+	background: #2271b1;
+	color: #fff;
+	border: none;
+	padding: 3px 7px;
+	border-radius: 3px;
+	font-size: 12px;
+	cursor: pointer;
+	line-height: 1;
+}
+
+.wcvm-inline-edit .wcvm-save-btn:hover {
+	background: #135e96;
+}
+
+.wcvm-inline-edit .wcvm-cancel-btn {
+	background: #fff;
+	color: #50575e;
+	border: 1px solid #8c8f94;
+	padding: 3px 7px;
+	border-radius: 3px;
+	font-size: 12px;
+	cursor: pointer;
+	line-height: 1;
+}
+
+.wcvm-inline-edit .wcvm-cancel-btn:hover {
+	background: #f0f0f1;
+}
+
+/* Inline save feedback */
+.wcvm-saving {
+	opacity: 0.6;
+	pointer-events: none;
+}
+
+.wcvm-save-success {
+	color: #00a32a;
+	animation: wcvm-fade-out 1.5s forwards;
+}
+
+.wcvm-save-error {
+	color: #d63638;
+	font-size: 12px;
+	margin-left: 4px;
+}
+
+@keyframes wcvm-fade-out {
+	0% { opacity: 1; }
+	70% { opacity: 1; }
+	100% { opacity: 0; }
+}
+
+/* Stock badges */
+.wcvm-stock-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: 12px;
+	font-weight: 400;
+	line-height: 1.5;
+	background: transparent;
+}
+
+.wcvm-stock--instock {
+	background: #c6e1c6;
+	color: #5b841b;
+}
+
+.wcvm-stock--outofstock {
+	background: #f8dda7;
+	color: #94660c;
+}
+
+.wcvm-stock--onbackorder {
+	background: #c9d7e8;
+	color: #2e4453;
+}
+
+/* Status indicator */
+.wcvm-status {
+	font-size: 12px;
+}
+
+.wcvm-status--enabled {
+	color: #00a32a;
+}
+
+.wcvm-status--disabled {
+	color: #d63638;
+}
+
+/* Date modified text */
+.wcvm-date-modified {
+	color: #a7aaad;
+	font-size: 12px;
+}
+
+/* Empty value placeholder */
+.wcvm-empty {
+	color: #a7aaad;
+}
+
+/* Quick edit row */
+.wcvm-quick-edit-row td {
+	padding: 0 !important;
+}
+
+.wcvm-quick-edit-panel {
+	background: #f6f7f7;
+	border: 1px solid #c3c4c7;
+	border-left: 4px solid #2271b1;
+	padding: 16px 20px;
+}
+
+.wcvm-quick-edit-fields {
+	display: flex;
+	gap: 24px;
+	flex-wrap: wrap;
+}
+
+.wcvm-quick-edit-group {
+	flex: 1;
+	min-width: 180px;
+}
+
+.wcvm-quick-edit-group h4 {
+	margin: 0 0 12px 0;
+	font-size: 13px;
+	color: #1d2327;
+	font-weight: 600;
+}
+
+.wcvm-quick-edit-field {
+	margin-bottom: 10px;
+}
+
+.wcvm-quick-edit-field label {
+	display: block;
+	font-size: 12px;
+	color: #50575e;
+	margin-bottom: 3px;
+}
+
+.wcvm-quick-edit-field input,
+.wcvm-quick-edit-field select {
+	width: 100%;
+	padding: 4px 8px;
+	border: 1px solid #8c8f94;
+	border-radius: 3px;
+	font-size: 13px;
+	box-sizing: border-box;
+}
+
+.wcvm-quick-edit-actions {
+	margin-top: 16px;
+	padding-top: 12px;
+	border-top: 1px solid #dcdcde;
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.wcvm-quick-edit-actions .button-primary {
+	min-width: 80px;
+}
+
+.wcvm-quick-edit-notice {
+	margin-left: auto;
+	font-size: 12px;
+}
+
+.wcvm-quick-edit-notice.error {
+	color: #d63638;
+}
+
+.wcvm-quick-edit-notice.success {
+	color: #00a32a;
+}
+
+/* Quick edit trigger button styling */
+.wcvm-quick-edit-trigger {
+	color: #2271b1;
+	cursor: pointer;
+}
+
+.wcvm-quick-edit-trigger:hover {
+	color: #135e96;
+}
+
+/* Table column widths */
+.wp-list-table .column-cb {
+	width: 32px;
+}
+
+.wp-list-table .column-image {
+	width: 50px;
+}
+
+.wp-list-table .column-status {
+	width: 80px;
+}
+
+/* Responsive: horizontal scroll */
+@media screen and (max-width: 1280px) {
+	.wcvm-quick-edit-fields {
+		flex-direction: column;
+	}
+}
